@@ -9,6 +9,6 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "glob": "^7.1.4"
+    "glob": "^13.0.6"
   }
 }
